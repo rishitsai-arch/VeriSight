@@ -1,0 +1,12 @@
+myvenv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+screenshots/
+captures/
+*.png
+*.jpg
+*.jpeg
